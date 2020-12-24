@@ -1,4 +1,4 @@
-# Chrome Driver 설치 
+## Chrome Driver 설치 
 > * Chrome 버전 확인 
 > * 설정 - Chrome - Chrome 정보 - Chrome 버젼 확인 
 > * 버전 87.0.4280.88(공식 빌드) (64비트) -> version 87
