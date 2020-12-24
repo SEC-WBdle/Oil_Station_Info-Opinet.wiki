@@ -2,9 +2,6 @@
 # LESSON1 
 ![HOW TO DOWNLOAD INFORMATION FROM THE WEBSITE](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/IMAGE/LESSON1.png)
 
-
-![OPINET DOWNLOAD](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/IMAGE/LESSON1.png)
-
 ## **전체 소스** 
 * [전체 소스](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/CODE/%5BOpinet%20Download%5D%20%EC%8B%BC%20%EC%A3%BC%EC%9C%A0%EC%86%8C%20%EC%B0%BE%EA%B8%B0%20-%20%EC%A7%80%EC%97%AD%EB%B3%84%20.ipynb)
 
@@ -30,7 +27,7 @@
 
 ## Step 4 - 웹페이져 section 별 접근경로
 ![OPINET DOWNLOAD](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/IMAGE/OPINET.JPG)
- * ![OPINET WEBSITE](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet)
+ * [OPINET WEBSITE](https://github.com/SEC-WBdle/Oil_Station_Info-Opinet)
  * [자세한 소스파일(.py)](  https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/CODE/Step%204%20-%20%EC%9B%B9%ED%8E%98%EC%9D%B4%EC%A7%80%20section%20%EA%B2%BD%EB%A1%9C%EB%B3%84%20%EC%A0%91%EA%B7%BC.py)
  
  
