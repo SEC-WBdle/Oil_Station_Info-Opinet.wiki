@@ -2,7 +2,7 @@
 ```
 #####################################
 # 싼 주유소 찾기 - 지역별
-# 지역 - 시군구 선택 list 가져오기
+# 지역 - 시/도 선택 list 가져오기
 #####################################
 
 # <select style ="width:62px;" id ="SIDO_NM0" name= "SIDO_NM0"> == $0
@@ -24,6 +24,10 @@ si_names.remove('')  # si_names_list에서 ''제거
 
 ## 지역 - 시군구 선택 list 가져오기
 ```
+#####################################
+# 싼 주유소 찾기 - 지역별
+# 지역 - 시/군/구 선택 list 가져오기
+#####################################
 # <select style ="width:62px;" id ="SIGUNGU_NM0" name= "SIGUNGU_NM0"> == $0
 #     <option value> 시/군/도 </option>
 #     <option value ="강남구" selected = "selected"> 강남구 </option>
