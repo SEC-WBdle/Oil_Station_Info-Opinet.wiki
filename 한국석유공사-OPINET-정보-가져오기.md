@@ -15,4 +15,5 @@ driver.get("http://www.opinet.co.kr")
 ```
 
 ***
-# IF BACKGROUND 에서 진행하고 싶다면 -- HEADLESS OPTION 이 필요 
+# HEADLESS OPTION
+IF BACKGROUND 에서 진행하고 싶다면 -- HEADLESS OPTION 이 필요 
