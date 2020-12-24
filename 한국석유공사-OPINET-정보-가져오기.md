@@ -15,5 +15,17 @@ driver.get("http://www.opinet.co.kr")
 ```
 
 ***
-# HEADLESS OPTION
+# Headless Option
 IF BACKGROUND 에서 진행하고 싶다면 -- HEADLESS OPTION 이 필요 
+```
+from selenium import webdriver
+options = webdriver.ChromeOptions()
+options.add_argument('headless')
+options.add_argument('window-size=1920x1080')
+options.add_argument("disable-gpu")
+driver = webdriver.Chrome("C:/Users/Sung/Downloads/chromedriver.exe", options = options)
+print ("Headless Chrome Initialized")
+params = {'behavior': 'allow', 'downloadPath': r'C:\Users\Sung\Downloads'}
+driver.execute_cdp_cmd('Page.setDownloadBehavior', params)
+driver.get("http://www.opinet.co.kr") #오피넷 접속
+```
