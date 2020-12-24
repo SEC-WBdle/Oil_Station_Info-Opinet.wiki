@@ -7,7 +7,10 @@
 from selenium import webdriver
 driver = webdriver.Chrome("C:/Users/Sung/Downloads/chromedriver.exe")
 driver.get("http://www.opinet.co.kr")
+```
 
+# Headless option
+```
 #####################################
 # 선택 사항 #
 # headless option
