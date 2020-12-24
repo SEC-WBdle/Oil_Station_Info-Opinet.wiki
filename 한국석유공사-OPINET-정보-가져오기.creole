@@ -1,9 +1,14 @@
 # Install Libraries 
-<code > pip install selenium --trusted-host pypi.python.org --trusted-host files.pythonhosted.org --trusted-host pypi.org </code>
+```
+!pip install selenium --trusted-host pypi.python.org --trusted-host files.pythonhosted.org --trusted-host pypi.org
+```
 
 
-WIKI 
-[[https://github.com/SEC-WBdle/Oil_Station_Info-Opinet/blob/main/CODE/%5BOpinet%20Download%5D%20%EC%8B%BC%20%EC%A3%BC%EC%9C%A0%EC%86%8C%20%EC%B0%BE%EA%B8%B0%20-%20%EC%A7%80%EC%97%AD%EB%B3%84%20.ipynb|OPINET DOWNLOAD]]
+#####################################
+# 주유쇼 관련 정보 가져오기 
+#####################################
+# opinet - 유가정보 제공 | 한국석유공사 
+# https://www.opinet.co.kr/
 
 ```ruby
 require 'redcarpet'
